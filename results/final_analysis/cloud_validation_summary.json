@@ -1,0 +1,20 @@
+{
+  "scenarios_analyzed": 5,
+  "scenario_order": [
+    "ideal",
+    "good",
+    "moderate",
+    "poor",
+    "severe"
+  ],
+  "latency_values_ms": [
+    167.08867809318647,
+    214.3801980931865,
+    312.7123580931865,
+    485.6275580931865,
+    1268.9491580931865
+  ],
+  "latency_monotonic_increasing": true,
+  "analysis_file_available": true,
+  "interpretation": "Cloud results are analytical simulations of infrastructure and network conditions. They do not represent measurements from a physical vehicle network or a real cloud deployment."
+}

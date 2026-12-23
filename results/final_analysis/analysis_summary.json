@@ -1,0 +1,97 @@
+{
+  "experiments_analyzed": 6,
+  "best_r2_experiment": "Centralized DNN",
+  "best_r2": 0.9303455950567319,
+  "best_mae_experiment": "Centralized DNN",
+  "best_mae": 1.9252524690669646,
+  "best_rmse_experiment": "Centralized DNN",
+  "best_rmse": 9.071709265642498,
+  "official_fedavg_baseline": {
+    "clients": 10,
+    "rounds": 5,
+    "mae": 3.084295,
+    "rmse": 9.766219,
+    "r2": 0.919272
+  },
+  "official_secure_fedavg": {
+    "clients": 10,
+    "rounds": 5,
+    "mae": 3.072371,
+    "rmse": 9.683497,
+    "r2": 0.920634
+  },
+  "dp_note": "DP experiments use update-level clipping and Gaussian noise. No formal epsilon/delta privacy accounting is provided.",
+  "secure_aggregation_note": "Secure aggregation is a pairwise additive masking prototype and does not implement dropout recovery, key exchange, or malicious-client protection.",
+  "network_note": "Network experiments are controlled analytical simulations and do not represent physical CAN, DSRC, C-V2X, 5G, TCP, or Ethernet traffic.",
+  "cloud_note": "Cloud infrastructure experiments are analytical simulations of latency, bandwidth and stochastic update delivery conditions. They do not represent measurements from a real cloud deployment or physical connected-vehicle communication network.",
+  "cloud_infrastructure": {
+    "scenarios_analyzed": 5,
+    "scenarios": [
+      {
+        "Scenario": "good",
+        "Rounds": 5,
+        "Average_Communication_Time_ms": 214.3801980931865,
+        "Minimum_Communication_Time_ms": 214.3801980931865,
+        "Maximum_Communication_Time_ms": 214.3801980931865,
+        "Successful_Updates": 50.0,
+        "Failed_Updates": 0.0,
+        "Success_Rate_Percent": 100.0,
+        "network_latency_ms": 30.0,
+        "bandwidth_mbps": 50.0,
+        "configured_packet_loss_probability": 0.01
+      },
+      {
+        "Scenario": "ideal",
+        "Rounds": 5,
+        "Average_Communication_Time_ms": 167.08867809318647,
+        "Minimum_Communication_Time_ms": 167.08867809318647,
+        "Maximum_Communication_Time_ms": 167.08867809318647,
+        "Successful_Updates": 50.0,
+        "Failed_Updates": 0.0,
+        "Success_Rate_Percent": 100.0,
+        "network_latency_ms": 10.0,
+        "bandwidth_mbps": 100.0,
+        "configured_packet_loss_probability": 0.0
+      },
+      {
+        "Scenario": "moderate",
+        "Rounds": 5,
+        "Average_Communication_Time_ms": 312.7123580931865,
+        "Minimum_Communication_Time_ms": 312.7123580931865,
+        "Maximum_Communication_Time_ms": 312.7123580931865,
+        "Successful_Updates": 50.0,
+        "Failed_Updates": 0.0,
+        "Success_Rate_Percent": 100.0,
+        "network_latency_ms": 50.0,
+        "bandwidth_mbps": 10.0,
+        "configured_packet_loss_probability": 0.02
+      },
+      {
+        "Scenario": "poor",
+        "Rounds": 5,
+        "Average_Communication_Time_ms": 485.6275580931865,
+        "Minimum_Communication_Time_ms": 485.6275580931865,
+        "Maximum_Communication_Time_ms": 485.6275580931865,
+        "Successful_Updates": 45.0,
+        "Failed_Updates": 5.0,
+        "Success_Rate_Percent": 90.0,
+        "network_latency_ms": 100.0,
+        "bandwidth_mbps": 5.0,
+        "configured_packet_loss_probability": 0.05
+      },
+      {
+        "Scenario": "severe",
+        "Rounds": 5,
+        "Average_Communication_Time_ms": 1268.9491580931865,
+        "Minimum_Communication_Time_ms": 1268.9491580931865,
+        "Maximum_Communication_Time_ms": 1268.9491580931865,
+        "Successful_Updates": 45.0,
+        "Failed_Updates": 5.0,
+        "Success_Rate_Percent": 90.0,
+        "network_latency_ms": 200.0,
+        "bandwidth_mbps": 1.0,
+        "configured_packet_loss_probability": 0.1
+      }
+    ]
+  }
+}

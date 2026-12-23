@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "connected-vehicle-acc-federated"
+version = "0.1.0"
+description = "Federated ACC DNN simulation using Flower and TensorFlow"
+requires-python = ">=3.13"
+license = { text = "MIT" }
+
+dependencies = [
+"flwr[simulation]>=1.36.0,<1.37.0",
+"tensorflow>=2.21.0,<2.22.0",
+"numpy>=2.5.0,<2.6.0",
+"pandas>=3.0.0,<3.1.0",
+"scikit-learn>=1.9.0,<2.0.0",
+"joblib>=1.6.0,<1.7.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+"/src",
+"/pyproject.toml",
+]
+
+[tool.flwr.app]
+publisher = "connected-vehicle-acc-project"
+
+[tool.flwr.app.components]
+serverapp = "src.federated.secure_server_app:app"
+clientapp = "src.federated.client_app:app"
+
+[tool.flwr.app.config]
+num-server-rounds = 1
+fraction-train = 1.0
+fraction-evaluate = 1.0
+local-epochs = 1
+batch-size = 2048
+learning-rate = 0.001
+save-model = true
+expected-num-clients = 10
+
+dp-enabled = false
+dp-clipping-norm = 1.0
+dp-noise-multiplier = 0.5
+dp-seed = 42
+
+project-root = "."
+secure-seed = 42
+experiment-name = "flower_secure_validation_1round"

@@ -1,0 +1,12 @@
+data/
+.venv*/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+.env*
+.streamlit/secrets.toml
+results/**/test_predictions.csv
+results/dashboard_experiments/
+results/secure_federated/
+results/federated/

@@ -1,0 +1,22 @@
+{
+  "experiment": "FedAvg ACC DNN",
+  "num_clients": 10,
+  "num_rounds": 5,
+  "communication_rounds_measured": 5,
+  "model_parameters": 11393,
+  "model_weight_bytes": 45572,
+  "model_weight_mb": 0.043460845947265625,
+  "saved_keras_file_bytes": 78800,
+  "saved_keras_file_mb": 0.0751495361328125,
+  "communication_model": "Estimated federated model-payload communication. Each participating client downloads one global model and uploads one local model update per training round.",
+  "total_download_bytes": 2278600,
+  "total_download_mb": 2.1730422973632812,
+  "total_upload_bytes": 2278600,
+  "total_upload_mb": 2.1730422973632812,
+  "total_communication_bytes": 4557200,
+  "total_communication_mb": 4.3460845947265625,
+  "final_mae": 3.084295224432425,
+  "final_rmse": 9.766218890720172,
+  "final_r2": 0.9192721757566434,
+  "note": "These values estimate model-payload communication and do not represent measured Ethernet/TCP packet traffic, TLS overhead, serialization overhead, or physical network latency."
+}

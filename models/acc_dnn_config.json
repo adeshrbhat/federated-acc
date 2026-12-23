@@ -1,0 +1,64 @@
+{
+  "project": "Cloud Assisted Federated Deep Neural Network Training Framework for Adaptive Cruise Control Optimization in Connected Vehicle Ecosystems",
+  "stage": "centralized_baseline",
+  "framework": "TensorFlow/Keras",
+  "tensorflow_version": "2.21.0",
+  "python_version": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "features": [
+    "Velocity",
+    "Acceleration",
+    "SpaceGap",
+    "L_Approach",
+    "R_Approach",
+    "L_Adjacent",
+    "R_Adjacent"
+  ],
+  "target": "future_space_gap",
+  "target_definition": "SpaceGap approximately 1.0 second after the current observation, matched by timestamp during preprocessing.",
+  "architecture": [
+    {
+      "layer": "Input",
+      "units": 7
+    },
+    {
+      "layer": "Dense",
+      "units": 128,
+      "activation": "relu"
+    },
+    {
+      "layer": "Dropout",
+      "rate": 0.2
+    },
+    {
+      "layer": "Dense",
+      "units": 64,
+      "activation": "relu"
+    },
+    {
+      "layer": "Dropout",
+      "rate": 0.2
+    },
+    {
+      "layer": "Dense",
+      "units": 32,
+      "activation": "relu"
+    },
+    {
+      "layer": "Dense",
+      "units": 1,
+      "activation": "linear"
+    }
+  ],
+  "loss": "Huber",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 2048,
+  "max_epochs": 100,
+  "early_stopping_patience": 12,
+  "reduce_lr_patience": 5,
+  "random_seed": 42,
+  "normalization": "StandardScaler fitted on training split only; validation and test transformed using the fitted training scaler.",
+  "data_path": ".\\data\\processed\\acc_ready_dataset.csv",
+  "model_path": ".\\models\\acc_dnn.keras",
+  "scaler_path": ".\\models\\acc_feature_scaler.joblib"
+}

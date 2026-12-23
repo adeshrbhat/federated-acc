@@ -1,0 +1,18 @@
+{
+  "mae": 1.9252524690669646,
+  "rmse": 9.071709265642498,
+  "r2": 0.9303455950567319,
+  "mse": 82.29590900034397,
+  "n_samples": 174939,
+  "keras_test_loss": 1.5306916236877441,
+  "keras_test_mae": 1.925252914428711,
+  "keras_test_rmse": 9.071708679199219,
+  "random_seed": 42,
+  "batch_size": 2048,
+  "max_epochs": 100,
+  "learning_rate": 0.001,
+  "feature_count": 7,
+  "train_samples": 816299,
+  "validation_samples": 174924,
+  "test_samples": 174939
+}

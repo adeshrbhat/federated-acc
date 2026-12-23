@@ -1,0 +1,27 @@
+{
+  "experiment": "Secure Aggregation Numerical Validation",
+  "protocol": "Pairwise Additive Masking",
+  "results": [
+    {
+      "num_clients": 2,
+      "seed": 42,
+      "plain_aggregation": "sum",
+      "secure_aggregation": "pairwise_additive_masking",
+      "masking_changed_client_updates": true,
+      "secure_equals_plain": true,
+      "relative_error": 2.5531757434302174e-07,
+      "status": "PASS"
+    },
+    {
+      "num_clients": 10,
+      "seed": 42,
+      "plain_aggregation": "sum",
+      "secure_aggregation": "pairwise_additive_masking",
+      "masking_changed_client_updates": true,
+      "secure_equals_plain": true,
+      "relative_error": 1.8031048974706081e-06,
+      "status": "PASS"
+    }
+  ],
+  "overall_status": "PASS"
+}

@@ -1,0 +1,37 @@
+.stApp {background:radial-gradient(ellipse at 72% 0,#102447,transparent 50%),#080f20}
+[data-testid=stHeader]{background:transparent}
+.block-container{max-width:1450px;padding:4rem 3vw 3rem}
+[data-testid=stSidebar]{background:#0b1529;border-right:1px solid #213452}
+[data-testid=stSidebar] button{justify-content:flex-start;border:0;background:transparent;color:#bbcae3;font-size:14px}
+[data-testid=stSidebar] button:hover,[data-testid=stSidebar] button[kind=primary]{background:#15354a;color:#68efe2}
+[data-testid=stSidebar] .stVerticalBlock{gap:.27rem}
+.brand,.nethead,.acc-page-header,.acc-process-top,.acc-process-heading,.acc-flow,.acc-sticker-row,.acc-process-meta{display:flex;align-items:center;gap:14px}
+.brand{font-size:21px;letter-spacing:-.6px;font-weight:700;margin-bottom:20px}
+.brand b,.nethead b,.acc-sticker,.acc-icon-token,.acc-card-icon{color:#63e5da;background:#103339;padding:7px 12px;border-radius:9px}
+.acc-page-header{margin:4px 0 12px}
+.acc-page-header h2{font-size:clamp(24px,3vw,36px);letter-spacing:-1px;padding:5px 0}
+.kicker,.num,.nethead b,.acc-process-status,.acc-sticker,.section{font:600 11px monospace;color:#68e2da;letter-spacing:1.4px;text-transform:uppercase}
+.section{margin:18px 0 6px;color:#879bbb}
+.sub,.desc,.acc-card p,.acc-process-subtitle,.netfoot,.nethead span{color:#a9bcd9;font-size:14px}
+.network,.acc-card,.acc-process-panel,.acc-flow-step,[data-testid=stMetric],[data-testid=stForm],[data-testid=stPlotlyChart]{background:#0e1b32;border:1px solid #273e60;border-radius:17px;padding:19px}
+.network{background:radial-gradient(ellipse at center,#23325b88,transparent 67%),radial-gradient(#28385a 1px,transparent 1px) 0 0/19px 19px,#0c192e;overflow:hidden}
+.network svg{width:100%;display:block}
+.nethead,.acc-process-top{justify-content:space-between}
+.netfoot{padding-top:10px;border-top:1px solid #263857;font-variant-numeric:tabular-nums}
+.signal{stroke-dasharray:9 101;animation:transfer 2.7s ease-in-out infinite alternate}
+@keyframes transfer{from{stroke-dashoffset:10}to{stroke-dashoffset:-101}}
+.lead{animation:forecast 1s ease-in-out}
+@keyframes forecast{from{transform:translateX(var(--start))}to{transform:translateX(0)}}
+.acc-card-icon,.acc-icon-token{display:inline-flex;padding:13px}
+.acc-flow,.acc-sticker-row,.acc-process-meta{flex-wrap:wrap}
+.acc-flow-step{flex:1;min-width:135px}
+.title,.acc-process-title{font-size:17px;font-weight:650;margin:7px 0}
+.acc-callout{background:#142640;border-left:3px solid #69ddd5;padding:16px;border-radius:6px;color:#cedbf1}
+.acc-warn{border-color:#f6bd73}
+.acc-process-log{background:#060e1c;max-height:300px;overflow:auto;overflow-wrap:anywhere;font:13px/1.6 monospace;padding:14px}
+.acc-process-meta,.acc-process-result{padding:12px 0;color:#73ddcf}
+.fail,.error{color:#ffa7aa}
+[data-testid=stMetricValue]{color:#89e8e0;font-variant-numeric:tabular-nums}
+[data-testid=stMain] button:hover{border-color:#58e0d6;box-shadow:0 0 18px #53e1da20}
+@media(max-width:760px){.block-container{padding:4rem 1rem}.network{padding:10px}.acc-icon-token,.acc-arrow{display:none}.nethead span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.signal,.lead{animation:none}}
